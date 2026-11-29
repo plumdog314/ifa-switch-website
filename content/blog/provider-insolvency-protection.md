@@ -32,7 +32,7 @@ faq:
 
 ## マン島の補償制度はどんな仕組み？
 
-マン島（英国とアイルランドの間にある、英国王室属領の島）には、生命保険の契約者を守る補償制度があります。根拠は1991年の規則（Life Assurance (Compensation of Policyholders) Regulations 1991）です。[フレンズプロビデント・インターナショナルの説明ページ](https://advisers.fpinternational.com/about-us/how-your-money-is-protected/)や[RL360の説明ページ](https://rl360.com/row/aboutus/why-the-isle-of-man.htm)によると、マン島の保険会社が債務を払えなくなった場合、制度の条件のもとで、保険会社の債務の90%を上限に補償されます。財源は、マン島の生命保険会社から集める拠出金（各社が出し合うお金）です。
+マン島（英国とアイルランドの間にある、英国王室属領の島）には、生命保険の契約者を守る補償制度があります。根拠は1991年の規則（Life Assurance (Compensation of Policyholders) Regulations 1991）です。[フレンズプロビデント・インターナショナルの説明ページ](https://advisers.fpinternational.com/about-us/how-your-money-is-protected/)や[RL360の説明ページ](https://rl360.com/row/aboutus/why-the-isle-of-man.htm)によると、マン島の保険会社が債務を払えなくなった場合、制度の条件のもとで、保険会社の債務の90%を上限に補償されます。財源は、破綻が起きたあとに、ほかのマン島の生命保険会社から集める拠出金（各社が出し合うお金。前もって積み立ててはいない）です。
 
 知っておきたい注意点もあります。
 

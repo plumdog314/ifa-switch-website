@@ -39,7 +39,7 @@ faq:
 | 商品 | 全部解約の控除（Surrender charge） |
 | --- | --- |
 | Vista（2005年1月の前後とも） | 満期日より前の全部解約で控除。一時払いのみの契約は控除なし |
-| Futura | 控除なし。ただし元本保証型の積立ファンドから売る場合は市場調整（市場の状況に応じて受取額を調整すること）がかかることがある |
+| Futura | 控除なし。ただし保証付きの積立ファンド（guaranteed accumulation fund）から売る場合は、市場水準調整の費用（market level adjustment charge：市場の水準に応じて差し引かれることがある費用）がかかることがある |
 | Regular Savings Plan | 払込期間中の全部解約で控除 |
 | International Wealth Account | 各払い込みから3年以内の全部解約で控除 |
 

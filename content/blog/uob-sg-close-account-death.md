@@ -65,7 +65,7 @@ UOBのページでは、次の3つの段階が示されています。
 
 Grant of Probateとは、遺言で指名された執行者に遺産を扱う権限を与える、裁判所の命令です。遺言がない場合は、配偶者や相続分のある親族がLetters of Administrationを申し立て、遺産管理人になります。
 
-申し立て先は、遺産がS$5百万以下ならFamily Courts（家庭裁判所）、それを超えるならHigh CourtのFamily Division（高等裁判所の家事部）とされています。[UOBのFAQ](https://www.uob.com.sg/personal/customer-service/accounts.page)では、争いのない場合でおよそ2〜6か月かかるとされ、弁護士への相談も案内されています。
+[シンガポールの裁判所の案内](https://www.judiciary.gov.sg/family/how-to-file-grant-of-probate)では、申し立て先は、遺産がS$5百万以下ならFamily Courts（家庭裁判所）、それを超えるならHigh CourtのFamily Division（高等裁判所の家事部）とされています。[UOBのFAQ](https://www.uob.com.sg/personal/customer-service/accounts.page)では、争いのない場合でおよそ2〜6か月かかるとされ、弁護士への相談も案内されています。
 
 ## 支店では、何を持っていくの？
 

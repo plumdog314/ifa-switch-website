@@ -1,13 +1,13 @@
 ---
 title: "スタンダードライフの積み立ては、減額や一時停止ができる？"
-description: "結論から言うと、香港の恒安標準人壽（亞洲）（旧スタンダードライフ・アジア）の積み立ては、減額は「Change in Contribution Form」（積立額の変更の書式）、一時停止は「Policy Alteration Form B」（契約内容の変更の書式B）で申し込みます。同社の積み立て商品Harvest 101などの停止には最低評価額と初期払込期間（契約の最初に決められた払い込みの期間）の条件があります。条件と影響を公式書式で解説します。"
+description: "結論から言うと、香港の恒安標準人壽（亞洲）（旧スタンダードライフ・アジア）の積み立ては、減額は「Change in Contribution Form」（積立額の変更の書式）、一時停止は「Policy Alteration Form B」（契約内容の変更の書式B）で申し込みます。同社の積み立て商品Harvest 101などの停止には最低評価額と初期払込期間（払い込みが初期口座に充てられる期間）の条件があります。条件と影響を公式書式で解説します。"
 date: "2026-11-22"
 updated: "2026-11-25"
 category: "procedures"
 tags: ["スタンダードライフ", "恒安標準人壽", "減額", "払込停止", "Harvest 101"]
 summary:
   - "香港の恒安標準人壽（亞洲）（旧スタンダードライフ・アジア）では、積み立て額の減額は「Change in Contribution Form」（積立額の変更の書式）の減額欄、払い込みの停止と再開は「Policy Alteration Form B」（契約内容の変更の書式B）で申し込み、どちらも原本を香港の本社に郵送する。"
-  - "Form Bによると、同社の積み立て商品であるHarvest 101・Harvest Elite・Harvest Supreme・Harvest Wealthで払い込みを止められるのは、契約が最低評価額の条件を満たし、最後の初期払込期間（契約の最初に決められた払い込みの期間）が終わっている場合に限られる。"
+  - "Form Bによると、同社の積み立て商品であるHarvest 101・Harvest Elite・Harvest Supreme・Harvest Wealthで払い込みを止められるのは、契約が最低評価額の条件を満たし、最後の初期払込期間（払い込みが初期口座に充てられる期間）が終わっている場合に限られる。"
   - "同社の書式と商品資料では、減額や停止によって元本を大きく失うことがあり、停止中も費用は差し引かれ続け、評価額が低くなると契約が自動的に終わることがあると説明されている。"
 faq:
   - q: "払い込みを止めると、すぐに解約控除がかかりますか？"
@@ -46,7 +46,7 @@ Change in Contribution Formの減額欄で、理由を選び、減額後の積�
 同社の積み立て商品であるHarvest 101、Harvest Elite、Harvest Supreme、Harvest Wealthでは、次の2つを満たす場合に限り、払い込みを止められます（Form Bの注意書き）。
 
 1. 契約が、会社の定める最低評価額の条件を満たしていること
-2. 最後の初期払込期間（Initial Contribution Period：契約の最初に決められた払い込みの期間）が終わっていること
+2. 最後の初期払込期間（Initial Contribution Period：払い込みが初期口座に充てられる期間）が終わっていること
 
 最低評価額の具体的な金額は、書式には書かれていません。各商品の約款で確認するよう案内されています。ほかの商品は、それぞれの商品パンフレットを見るよう書かれています。
 
@@ -73,7 +73,7 @@ Harvest 101の資料では、払い込みの停止は一時的なもので、初
 
 ## アイルランドの会社の契約はどうなの？
 
-アイルランドのStandard Life International dacの国際ボンド（一括で払い込む投資型の保険）では、一時払いの追加と定期的な払い込みができると[商品ページ](https://www.standardlife.co.uk/adviser/investment-bonds/offshore-bond)に書かれています。ただし、定期的な払い込みの減額や停止の条件は、公開資料では確認できませんでした。同社の[手続き案内](https://www.standardlife.co.uk/adviser/help/international-bond-servicing)にある窓口で確認してください。
+アイルランドのStandard Life International dacの国際ボンド（海外の保険会社が出す投資型の保険。一括での払い込みが基本で、追加や定期の払い込みもできる）では、一時払いの追加と定期的な払い込みができると[商品ページ](https://www.standardlife.co.uk/adviser/investment-bonds/offshore-bond)に書かれています。ただし、定期的な払い込みの減額や停止の条件は、公開資料では確認できませんでした。同社の[手続き案内](https://www.standardlife.co.uk/adviser/help/international-bond-servicing)にある窓口で確認してください。
 
 ## まとめ
 

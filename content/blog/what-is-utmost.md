@@ -42,7 +42,7 @@ faq:
 
 | 年 | 出来事 | 出典 |
 | --- | --- | --- |
-| 2006年 | オールド・ミューチュアルがスカンディアを買収。マン島ではRoyal Skandiaとして営業していた | [Quilter plcの2018年目論見書（株式を売り出すときの説明書）](https://plc.quilter.com/siteassets/documents/prospectus/2018-04-09-quilter-plc-prospectus.pdf) |
+| 2006年 | オールド・ミューチュアルがスカンディアを買収。マン島ではRoyal Skandiaとして営業していた | [Quilter plcの2018年の目論見書（社債を発行するときの説明書）](https://plc.quilter.com/siteassets/documents/prospectus/2018-04-09-quilter-plc-prospectus.pdf) |
 | 2018年 | マン島の会社名はOld Mutual International Isle of Man Limited | 同上 |
 | 2020年 | 国際事業の名称がQuilter Internationalに変わる | [Quilterの沿革](https://www.quilter.com/help-and-support/due-diligence-made-easy/provide-a-brief-history-of-your-company/) |
 | 2021年11月30日 | UtmostグループがQuilter Internationalの買収を完了 | [Utmostの発表](https://www.utmostgroup.com/wp-content/uploads/2021/11/Quilter-Intl-Completion.pdf) |

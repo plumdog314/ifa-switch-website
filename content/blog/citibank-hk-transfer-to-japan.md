@@ -44,7 +44,7 @@ SWIFTコードは、銀行ごとに決まっている国際的な識別番号で
 
 ## シティバンク側の手数料はいくら？
 
-オンラインで送る場合、Citigold（資産の多い人向けの口座の種類）は免除、Citi PriorityはHK$75、CitibankingはHK$200です。2026年10月版の[料金表（Service Fees）](https://www.citibank.com.hk/english/banking/pdf/service_fee.pdf)の「Outward Remittance Fee」の欄をまとめます。
+オンラインで送る場合、Citigold（資産の多い人向けの顧客区分）は免除、Citi PriorityはHK$75、CitibankingはHK$200です。2026年10月版の[料金表（Service Fees）](https://www.citibank.com.hk/english/banking/pdf/service_fee.pdf)の「Outward Remittance Fee」の欄をまとめます。
 
 | 口座の種類 | オンライン（1件） | 支店など窓口（1件） |
 | --- | --- | --- |

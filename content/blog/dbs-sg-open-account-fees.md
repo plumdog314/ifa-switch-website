@@ -28,7 +28,7 @@ faq:
 DBSの[外国人向けの案内ページ](https://www.dbs.com.sg/personal/deposits/for-foreigners/new-to-singapore)では、必要なものとして次が挙げられています。
 
 - パスポート
-- 有効なパス（Employment Pass、S Pass、Student Passなど。いずれも就労や留学のためのパス）。発行前の仮承認の通知（In-Principle Approval）も可
+- 有効なパス（Employment Pass、S Pass、Student Pass、Dependant Passなど。シンガポールでの就労・留学・滞在を示すパス）。発行前の仮承認の通知（In-Principle Approval）も可
 - 住所を確認できる書類
 - 日本などほかの国の税金の居住者である場合は、それを示す書類
 
