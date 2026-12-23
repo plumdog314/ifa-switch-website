@@ -14,6 +14,32 @@ const COMPANY: { label: string; value: string; href?: string; external?: boolean
   { label: "ウェブサイト", value: "https://ifa-switch.com", href: "https://ifa-switch.com", external: true },
 ];
 
+// 初めての方が「ここは大丈夫か」を確かめられるよう、運営のしかたを事実だけで示す。
+const PROMISES: { title: string; body: string; link?: { href: string; label: string; external?: boolean } }[] = [
+  {
+    title: "お支払いはクレジットカードのみ",
+    body: "お支払いは、決済サービスのStripeを通したクレジットカード払いだけです。銀行振込や、個人名義の口座への送金をお願いすることはありません。",
+  },
+  {
+    title: "料金はすべて公開しています",
+    body: "料金は料金ページに載せている金額がすべてです。お持ちの資産の額によって料金が変わることはありません。",
+    link: { href: "/pricing", label: "料金を見る" },
+  },
+  {
+    title: "解約はご自身でいつでもできます",
+    body: "サポートプランは、Stripeの契約管理ページから、私たちに連絡しなくてもご自身で解約できます。",
+    link: { href: "/pricing", label: "契約内容の確認・解約" },
+  },
+  {
+    title: "IFAや保険会社から報酬を受け取りません",
+    body: "担当IFAの変更をお手伝いするときも、移る先のIFAや保険会社から、紹介料や手数料などの報酬は一切受け取っていません。",
+  },
+  {
+    title: "商品を売りません",
+    body: "IFAスイッチ自身は、金融商品の勧誘や販売、個別の投資助言を行いません。個別の資産配分のアドバイスは、提携するライセンス保有アドバイザーが提供します。",
+  },
+];
+
 const DISCLAIMER = [
   {
     title: "情報提供について",
@@ -86,6 +112,36 @@ export default function AboutPage() {
                     </a>
                   ) : (
                     item.value
+                  )}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
+      {/* 安心してご利用いただくために */}
+      <section className="border-b border-border">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+          <div className="lg:col-span-4 min-w-0">
+            <h2 className="font-display font-extrabold text-2xl sm:text-3xl leading-snug">安心してご利用いただくために</h2>
+            <p className="mt-3 text-sm text-text-light leading-relaxed">
+              紹介者やIFAと連絡が取れなくなって困った方にご利用いただくサービスだからこそ、運営のしかたをはっきりお伝えします。
+            </p>
+          </div>
+          <dl className="lg:col-span-8 min-w-0 border-t border-ink">
+            {PROMISES.map((p) => (
+              <div key={p.title} className="py-5 border-b border-border">
+                <dt className="font-bold">{p.title}</dt>
+                <dd className="mt-2 text-sm leading-relaxed text-text-light">
+                  {p.body}
+                  {p.link && (
+                    <>
+                      {" "}
+                      <Link href={p.link.href} className="text-primary font-bold hover:underline whitespace-nowrap">
+                        {p.link.label}
+                      </Link>
+                    </>
                   )}
                 </dd>
               </div>

@@ -67,7 +67,7 @@ export const THEMES: Theme[] = [
   {
     id: "tax",
     name: "税金・確定申告",
-    lead: "解約・満期・預金の利息・金の売却、国外財産調書やCRS",
+    lead: "解約・満期・預金の利息・ゴールドの売却、国外財産調書やCRS",
     featured: ["tax-on-surrender", "tax-on-maturity", "tax-on-offshore-savings", "hsbc-hk-tax-japan", "tax-on-selling-gold", "crs-explained"],
     match: (p) => p.category === "tax" || has(p, /tax|crs-|my-number|payment-record/),
   },
