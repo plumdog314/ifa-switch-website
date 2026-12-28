@@ -32,7 +32,7 @@ export const PLANS: Plan[] = [
   {
     id: "lite",
     name: "ライト",
-    lead: "AIと手続きガイドで、自分で進めたい方に",
+    lead: "手続きガイドと英語のひな形で、自分で進めたい方に",
     price: { monthly: 980, yearly: 9800 },
     // 会員機能は Vercel の環境変数（docs/members-setup.md）に依存する。
     // 価格ID: 月 price_1Ue8ovA8BpLOBDx9QbiwXUzq ／ 年 price_1Ue8pVA8BpLOBDx96ygSvYvX
@@ -41,9 +41,9 @@ export const PLANS: Plan[] = [
       yearly: "https://buy.stripe.com/8x2aEW1wV4uIaC038Q8bS06",
     },
     includes: [
-      "AIチャットを会員枠で利用（1日50問まで）",
       "保険会社別の詳しい手続きガイド",
       "英語の手紙のひな形集（住所変更・明細の請求など）",
+      "AIチャットの利用枠が1日50問に（制度と手続きの一般的な案内）",
     ],
     status: "available",
     note: "お支払いが終わると、そのまま会員ページが開きます。別の端末では、お申し込みのメールアドレスでログインできます。",

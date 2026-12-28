@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { marked } from "marked";
 import { track } from "@vercel/analytics";
 import { Send, Sparkles, RotateCcw } from "lucide-react";
@@ -106,6 +107,11 @@ export default function ChatClient() {
         )
       )}
       <div ref={bottomRef} />
+
+      <p className="-mb-4 text-xs text-text-light leading-relaxed">
+        回答はAIが自動で作る一般的な情報で、投資助言ではありません。誤りや古い情報が含まれることがあります。個別のご相談は
+        <Link href="/contact" className="underline">担当者へ（お問い合わせ）</Link>。
+      </p>
 
       <form
         onSubmit={(e) => {

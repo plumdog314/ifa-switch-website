@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { PLANS, SPOTS, yen } from "@/lib/plans";
 
-const SUPPORT = PLANS.find((p) => p.id === "support")!;
+const PAID_PLANS = PLANS.filter((p) => p.id !== "free");
 
 const PORTFOLIO = [
   {
@@ -197,24 +197,29 @@ export default function ServicePage() {
           <div className="lg:col-span-4 min-w-0">
             <h2 className="font-display font-extrabold text-2xl sm:text-3xl leading-snug">料金</h2>
             <p className="mt-4 text-[15px] leading-loose text-text-light">
-              記事とAIチャットは無料です。手続きは、月額のサポートプランか、1回ごとの手続きサポートでお受けしています（いずれも税込）。
+              記事とAIチャットは無料です。手続きガイドを見ながらご自身で進める方にはライトプラン、担当者に相談しながら進めたい方にはサポートプランか1回ごとの手続きサポートをご用意しています（いずれも税込）。
             </p>
           </div>
           <div className="lg:col-span-8 min-w-0">
             <dl className="border-t border-ink">
-              <div className="py-5 border-b border-border grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_auto] gap-x-6 gap-y-1">
-                <dt className="font-bold">サポートプラン</dt>
-                <dd className="font-display font-extrabold text-xl tabular flex flex-wrap gap-x-4 gap-y-1">
-                  <span className="whitespace-nowrap">
-                    {yen(SUPPORT.price.monthly!)}
-                    <span className="text-sm font-sans font-normal text-text-light">／月</span>
-                  </span>
-                  <span className="whitespace-nowrap">
-                    {yen(SUPPORT.price.yearly!)}
-                    <span className="text-sm font-sans font-normal text-text-light">／年</span>
-                  </span>
-                </dd>
-              </div>
+              {PAID_PLANS.map((p) => (
+                <div
+                  key={p.id}
+                  className="py-5 border-b border-border grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_auto] gap-x-6 gap-y-1"
+                >
+                  <dt className="font-bold">{p.name}プラン</dt>
+                  <dd className="font-display font-extrabold text-xl tabular flex flex-wrap gap-x-4 gap-y-1">
+                    <span className="whitespace-nowrap">
+                      {yen(p.price.monthly!)}
+                      <span className="text-sm font-sans font-normal text-text-light">／月</span>
+                    </span>
+                    <span className="whitespace-nowrap">
+                      {yen(p.price.yearly!)}
+                      <span className="text-sm font-sans font-normal text-text-light">／年</span>
+                    </span>
+                  </dd>
+                </div>
+              ))}
               {SPOTS.map((s) => (
                 <div
                   key={s.id}
