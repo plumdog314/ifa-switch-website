@@ -87,7 +87,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-12 sm:pt-12 sm:pb-16">
           <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] gap-6 lg:gap-10 items-center">
             <div className="min-w-0">
-            <h1 className="text-[1.2rem] min-[375px]:text-2xl sm:text-3xl lg:text-[2.25rem] font-bold leading-snug [overflow-wrap:anywhere]">
+            <h1 className="text-[min(1.5rem,calc((100vw-2rem)/16.5))] sm:text-3xl xl:text-[2.25rem] font-bold leading-snug [overflow-wrap:anywhere]">
               海外の積み立て、保険、
               <br />
               銀行口座、金（ゴールド）のこと。
