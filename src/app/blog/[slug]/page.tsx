@@ -135,7 +135,7 @@ export default async function BlogPostPage({ params }: Props) {
           )}
 
           <article
-            className="prose prose-slate max-w-none prose-headings:text-text prose-h2:mt-12 prose-h2:pb-2 prose-h2:border-b prose-h2:border-border prose-p:leading-loose prose-a:text-primary prose-table:text-sm"
+            className="prose prose-slate max-w-none prose-headings:text-text prose-h2:mt-12 prose-h2:pb-2 prose-h2:border-b prose-h2:border-border prose-p:leading-loose prose-a:text-primary prose-table:text-sm prose-blockquote:not-italic prose-blockquote:font-normal [&_blockquote_p]:before:content-none [&_blockquote_p]:after:content-none"
             dangerouslySetInnerHTML={{ __html: post.html }}
           />
 

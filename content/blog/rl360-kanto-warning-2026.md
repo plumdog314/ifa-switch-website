@@ -22,13 +22,13 @@ faq:
 
 関東財務局の公表ページ「[無登録で金融商品取引業等を行う者について（RL360 Insurance Company Limited）](https://lfb.mof.go.jp/kantou/rizai/pagekthp033000414.html)」の内容は、次のとおりです。
 
-| 項目 | 内容 |
+| <span style="white-space:nowrap">項目</span> | 内容 |
 | --- | --- |
-| 公表日 | 2026年（令和8年）5月15日 |
-| 業者名 | RL360 Insurance Company Limited |
-| 所在地 | マン島ダグラス（International House, Cooil Road） |
-| 内容 | 組成するファンドに出資を受けた金銭の運用を行っていたもの |
-| 備考 | RSP（定期積立プラン）等の集団投資スキーム（ファンド）に一般投資家の出資を受け入れ、有価証券への投資として運用を行っていることが判明した |
+| <span style="white-space:nowrap">公表日</span> | 2026年（令和8年）5月15日 |
+| <span style="white-space:nowrap">業者名</span> | RL360 Insurance Company Limited |
+| <span style="white-space:nowrap">所在地</span> | マン島ダグラス（International House, Cooil Road） |
+| <span style="white-space:nowrap">内容</span> | 組成するファンドに出資を受けた金銭の運用を行っていたもの |
+| <span style="white-space:nowrap">備考</span> | RSP（定期積立プラン）等の集団投資スキーム（ファンド）に一般投資家の出資を受け入れ、有価証券への投資として運用を行っていることが判明した |
 
 同じ内容は、金融庁の「[無登録で金融商品取引業を行う者の名称等について](https://www.fsa.go.jp/ordinary/chuui/mutouroku.html)」の一覧にも掲載されています。公表文には、業者名や所在地は勧誘資料などにもとづく記載で、虚偽の可能性があるという注記も付いています。
 

@@ -108,53 +108,54 @@ export default function ChatClient() {
       )}
       <div ref={bottomRef} />
 
-      <p className="-mb-4 text-xs text-text-light leading-relaxed">
-        回答はAIが自動で作る一般的な情報で、投資助言ではありません。誤りや古い情報が含まれることがあります。個別のご相談は
-        <Link href="/contact" className="underline">担当者へ（お問い合わせ）</Link>。
-      </p>
-
       <form
         onSubmit={(e) => {
           e.preventDefault();
           send(input);
         }}
-        className="sticky bottom-4 bg-white border border-border rounded-2xl shadow-sm p-3 flex gap-2 items-end"
+        className="sticky bottom-4 bg-white border border-border rounded-2xl shadow-sm p-3"
       >
-        <textarea
-          value={input}
-          onChange={(e) => setInput(e.target.value)}
-          onKeyDown={(e) => {
-            if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) {
-              e.preventDefault();
-              send(input);
-            }
-          }}
-          rows={3}
-          maxLength={4000}
-          placeholder="例：保有しているプラン名、ファンド名と配分（％）、積立額や経過年数などを書いてください。証券番号やパスワードは書かないでください。"
-          className="flex-1 resize-none text-sm outline-none px-2 py-1"
-        />
-        <div className="flex flex-col gap-2">
-          {messages.length > 0 && (
+        <div className="flex gap-2 items-end">
+          <textarea
+            value={input}
+            onChange={(e) => setInput(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) {
+                e.preventDefault();
+                send(input);
+              }
+            }}
+            rows={3}
+            maxLength={4000}
+            placeholder="例：保有しているプラン名、ファンド名と配分（％）、積立額や経過年数などを書いてください。証券番号やパスワードは書かないでください。"
+            className="flex-1 resize-none text-sm outline-none px-2 py-1"
+          />
+          <div className="flex flex-col gap-2">
+            {messages.length > 0 && (
+              <button
+                type="button"
+                onClick={() => setMessages([])}
+                disabled={loading}
+                aria-label="会話をリセット"
+                className="p-2 rounded-full text-text-light hover:text-primary disabled:opacity-40"
+              >
+                <RotateCcw size={18} />
+              </button>
+            )}
             <button
-              type="button"
-              onClick={() => setMessages([])}
-              disabled={loading}
-              aria-label="会話をリセット"
-              className="p-2 rounded-full text-text-light hover:text-primary disabled:opacity-40"
+              type="submit"
+              disabled={loading || !input.trim()}
+              aria-label="送信"
+              className="p-3 rounded-full bg-primary text-white hover:bg-primary-dark disabled:opacity-40 transition-colors"
             >
-              <RotateCcw size={18} />
+              <Send size={18} />
             </button>
-          )}
-          <button
-            type="submit"
-            disabled={loading || !input.trim()}
-            aria-label="送信"
-            className="p-3 rounded-full bg-primary text-white hover:bg-primary-dark disabled:opacity-40 transition-colors"
-          >
-            <Send size={18} />
-          </button>
+          </div>
         </div>
+        <p className="mt-2 px-2 text-xs text-text-light leading-relaxed">
+          AIの一般的な情報で、投資助言ではありません。誤りを含むことがあります。個別のご相談は
+          <Link href="/contact" className="underline">お問い合わせ</Link>へ。
+        </p>
       </form>
     </div>
   );
