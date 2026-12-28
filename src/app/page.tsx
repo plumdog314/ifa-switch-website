@@ -90,7 +90,7 @@ export default function Home() {
             <h1 className="text-[1.2rem] min-[375px]:text-2xl sm:text-3xl lg:text-[2.25rem] font-bold leading-snug [overflow-wrap:anywhere]">
               海外の積み立て、保険、
               <br />
-              銀行口座、ゴールドのこと。
+              銀行口座、金（ゴールド）のこと。
               <br />
               困ったら、ここから探せます。
             </h1>

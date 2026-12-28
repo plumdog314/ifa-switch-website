@@ -121,7 +121,7 @@ export type Holding = { id: string; name: string; group: HoldingGroup; match: Re
 export const HOLDING_GROUPS: { id: HoldingGroup; name: string }[] = [
   { id: "plan", name: "海外積み立て・保険の会社" },
   { id: "bank", name: "海外の銀行" },
-  { id: "gold", name: "ゴールド" },
+  { id: "gold", name: "金（ゴールド）" },
 ];
 
 export const HOLDINGS: Holding[] = [
@@ -144,7 +144,7 @@ export const HOLDINGS: Holding[] = [
   { id: "ocbc-sg", name: companyName("ocbc-sg"), group: "bank", match: /^ocbc-sg/ },
   { id: "uob-sg", name: companyName("uob-sg"), group: "bank", match: /^uob-sg/ },
   { id: "citibank-sg", name: companyName("citibank-sg"), group: "bank", match: /^citibank-sg/ },
-  { id: "gold", name: "ゴールド", group: "gold", match: /gold/ },
+  { id: "gold", name: "金（ゴールド）", group: "gold", match: /gold/ },
 ];
 
 export const getHolding = (id: string) => HOLDINGS.find((h) => h.id === id);

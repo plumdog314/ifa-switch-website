@@ -14,9 +14,9 @@ import { THEMES, HOLDINGS, HOLDING_GROUPS } from "@/lib/themes";
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "記事を探す｜海外積み立て・海外の銀行口座・ゴールドの解説",
+  title: "記事を探す｜海外積み立て・海外の銀行口座・金（ゴールド）の解説",
   description:
-    "海外積み立て・保険、香港やシンガポールの銀行口座、ゴールドについて、手続き・税金・相続・トラブルの解説記事を、困っていることや契約先の会社から探せます。",
+    "海外積み立て・保険、香港やシンガポールの銀行口座、金（ゴールド）について、手続き・税金・相続・トラブルの解説記事を、困っていることや契約先の会社から探せます。",
   alternates: { canonical: "/blog", types: { "application/rss+xml": "/feed.xml" } },
 };
 
